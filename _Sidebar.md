@@ -1,6 +1,6 @@
 
 - [Home](https://github.com/dwisianto/dots/wiki)
-- [VSCode](https://github.com/dwisianto/dots/vscode)
+- [VSCode](https://github.com/dwisianto/dots/wiki/VSCode)
 - [Bash](https://github.com/dwisianto/dots/wiki)
 - [Python](https://github.com/dwisianto/dots/wiki/Python)
   - [Anaconda](https://github.com/dwisianto/dots/wiki/Python)
