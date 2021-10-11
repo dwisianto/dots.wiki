@@ -1,4 +1,21 @@
-# 
+
+
+
+#  Visual Studio Code
+
+# Settings
+
+
+| | | |
+|-|-|-|
+| | | |
+| Default   | Ctrl-P > Default Settings | |
+| Workspace | ~/.vscode | |
+| User      | ~/.config/Code/User | |
+
+
+# Key Binding
+
 
 - ~/.vscode
 - settings.json
